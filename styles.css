@@ -1,0 +1,346 @@
+/* ====== RESET BÁSICO ====== */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* ====== ESTILOS GLOBALES ====== */
+  body {
+    font-family: Arial, sans-serif;
+    background: radial-gradient(ellipse at top, #1a1a2e 0%, #0d0d0d 60%, #050505 100%);
+    background-attachment: fixed;
+    color: #FFFFFF;
+    line-height: 1.6;
+    padding: 30px 20px;
+    min-height: 100vh;
+  }
+
+  /* Imágenes secundarias por defecto: 30x30 */
+  img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+  }
+
+  /* Imagen de perfil principal: 50x50 */
+  .personal-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    display: block;
+    border-radius: 50%;
+    border: 2px solid #FFFF00;
+    box-shadow: 0 0 15px rgba(255, 255, 0, 0.4);
+  }
+
+  /* ====== CONTENEDOR PRINCIPAL ====== */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* ====== HERO / ENCABEZADO ====== */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+    margin-bottom: 70px;
+    padding: 20px 0;
+  }
+
+  .hero-title {
+    width: 100%;
+    padding: 60px 20px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,0,0.03));
+    color: #FFFF00;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+  }
+
+  .hero-title h1 {
+    font-size: 44px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(255, 255, 0, 0.3);
+  }
+
+  .hero-slogan {
+    width: 80%;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background-color: rgba(255, 255, 255, 0.03);
+    color: #FFFF00;
+    font-size: 22px;
+    font-style: italic;
+    border-radius: 10px;
+  }
+
+  .hero-subtitle {
+    font-size: 14px;
+    color: #FFFF00;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    opacity: 0.9;
+  }
+
+  /* ====== SECCIÓN INFO PERSONAL ====== */
+  .info-personal {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 70px;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: linear-gradient(135deg, rgba(255,255,0,0.05), rgba(255,255,255,0.02));
+    border-radius: 14px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  .info-personal-img-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .info-personal-text {
+    color: #FFFF00;
+  }
+
+  .info-personal-text h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+    color: #FFFF00;
+    letter-spacing: 2px;
+  }
+
+  .info-personal-text p {
+    font-size: 16px;
+    color: #FFFF00;
+  }
+
+  /* ====== TÍTULOS DE SECCIÓN ====== */
+  .section-title {
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    position: relative;
+    padding-bottom: 12px;
+    text-align: center;
+  }
+  .section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #FFFFFF, transparent);
+  }
+
+  /* ====== SECCIÓN INSTRUCTORES ====== */
+  .instructores {
+    margin-bottom: 70px;
+  }
+
+  .instructores-img {
+    width: 100%;
+    height: 320px;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    position: relative;
+  }
+  .instructores-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+  .instructores-img::after {
+    content: "NUESTRO EQUIPO";
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    color: #FFFFFF;
+    font-size: 22px;
+    letter-spacing: 3px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+  }
+
+  .profe-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+
+  .profe-card {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+    text-align: center;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+  .profe-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.08);
+  }
+
+  .profe-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    border: 2px solid #FFFFFF;
+    object-fit: cover;
+  }
+
+  .profe-card h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  .profe-card .role {
+    font-size: 12px;
+    color: #FFFF00;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+  .profe-card p {
+    font-size: 14px;
+    opacity: 0.85;
+  }
+
+  /* ====== SECCIÓN VALORES ====== */
+  .valores {
+    margin-bottom: 70px;
+  }
+
+  .valores-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .valores-img {
+    width: 100%;
+    height: 280px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  }
+  .valores-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .valores-text {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+    font-size: 16px;
+    border-radius: 12px;
+  }
+  .valores-text strong {
+    color: #FFFF00;
+  }
+
+  /* ====== SECCIÓN CLASES / CURSOS ====== */
+  .clases {
+    margin-bottom: 70px;
+  }
+
+  .clases-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .clase-card {
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .clase-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.08);
+  }
+
+  .clase-card-img {
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+  }
+  .clase-card-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .clase-card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+  }
+
+  .clase-card h3 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .clase-card p {
+    font-size: 13px;
+    opacity: 0.85;
+  }
+
+  .clase-card-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+  }
+
+  /* ====== FOOTER ====== */
+  footer {
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin-top: 50px;
+    font-size: 14px;
+    color: #FFFF00;
+    letter-spacing: 1px;
+  }
+
+  /* ====== RESPONSIVE ====== */
+  @media (max-width: 900px) {
+    .info-personal { grid-template-columns: 1fr; text-align: center; }
+    .profe-row { grid-template-columns: 1fr; }
+    .clases-row { grid-template-columns: 1fr 1fr; }
+    .valores-wrapper { grid-template-columns: 1fr; }
+    .hero-title h1 { font-size: 28px; }
+  }
+
+  @media (max-width: 480px) {
+    .clases-row { grid-template-columns: 1fr; }
+  }
